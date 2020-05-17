@@ -258,6 +258,9 @@ Dimension, Annotation, and Line Group settings can be found in Object Tab of the
 ### Arrow Size
 - Set the size of the dimension terminations
 
+### Arrow Angle
+- Set the angle of triangle and arrow terminations
+
 ### Draw In Front
 - Makes this element Ignore Visibility tests.
 
