@@ -22,7 +22,7 @@
 
 The main tool panel is where you can add MeasureIt-ARCH Items to your 3D scene. This toolbar is located in the **3D Viewport ** and can be accessed by **pressing the "n" key**
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/16860574/82156303-681cb300-9848-11ea-8f82-531d38fddc9a.png">
+<img align="right" width="300" src="https://user-images.githubusercontent.com/16860574/82161852-30286680-986e-11ea-87dc-409d36c4a1ef.png">
 
 
 ### Show / Hide MeasureIt Toggle
