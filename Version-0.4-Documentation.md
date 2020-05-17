@@ -191,7 +191,16 @@ Dimension, Annotation, and Line Group settings can be found in Object Tab of the
 - Deletes the Dimension
 
 
- 
+## Dimension Menu (Chevron Icon)
+
+### Add to Area (Edit Mode Only)
+- Adds selected Faces to the active Area Dimension
+
+### Remove from Area (Edit Mode Only)
+- Removes selected Faces from the active Area Dimension
+
+### Cursor to Arc Origin
+- Snaps the 3D cursor to the center of an Arc Dimension
 
 
 ## Dimension Settings
