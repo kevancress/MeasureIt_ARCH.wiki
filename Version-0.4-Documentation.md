@@ -200,7 +200,7 @@ Dimension, Annotation, and Line Group settings can be found in Object Tab of the
 - Removes selected Faces from the active Area Dimension
 
 ### Cursor to Arc Origin
-- Snaps the 3D cursor to the center of an Arc Dimension
+- Snaps the 3D cursor to the center of the active Arc Dimension
 
 
 ## Dimension Settings
